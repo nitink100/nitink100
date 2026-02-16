@@ -67,8 +67,8 @@ Repo: https://github.com/nitink100/StoryLoop-Judge
 I keep my GitHub **project-heavy**, but here’s a quick snapshot:
 
 - **Software Engineer @ S.W.A.G. (stealth startup)** — realtime/messaging systems (FastAPI, WebSockets, Redis, push/email fanout)
-- **Software Engineering Intern @ Copart (Dallas)** — Ruby + Spring Boot microservices, idempotency with Redis, workflow automation across states
-- **Software Engineering Intern @ Copart India (Hyderabad)** — Ruby services, Kafka streams, Solr-backed dashboards, Sidekiq + Redis automation
+- **Software Engineer @ Copart (Dallas)** — Ruby + Spring Boot microservices, idempotency with Redis, workflow automation across states
+- **Software Engineer @ Copart India (Hyderabad)** — Ruby services, Kafka streams, Solr-backed dashboards, Sidekiq + Redis automation
 
 ---
 
