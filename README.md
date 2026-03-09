@@ -1,6 +1,10 @@
-# Hi, I’m Nitin Kanna 👋
+# Hi, I’m Nitin Kanna.
 
-I’m a recent CS grad who enjoys building **product-quality, end-to-end systems** — especially where **LLMs, agentic workflows, and clean engineering** meet a thoughtful UI.
+I enjoy building product quality systems where strong backend engineering meets thoughtful user experiences. Much of my work focuses on distributed backend systems, realtime infrastructure, and modern AI workflows.
+
+Professionally I work on realtime messaging systems powering live commerce platforms, designing event driven architectures using WebSockets, Redis Streams, and reliable messaging patterns that keep systems stable under load.
+
+I also explore how language models can be integrated into production systems in predictable ways. My focus areas include structured outputs, evaluation driven development, asynchronous pipelines, and building AI powered features that remain reliable at scale.
 
 Right now, I’m focused on learning (and shipping) **Agentic AI**, **MLOps**, and **LLM-first application patterns** — including evals, tracing, reliability, and data modeling.
 
